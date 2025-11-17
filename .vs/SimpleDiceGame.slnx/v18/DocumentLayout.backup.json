@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fordp\\OneDrive\\Desktop\\repos\\SimpleDiceGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69542900-379D-465E-A8CA-0391C28C2BDB}|SimpleDiceGame\\SimpleDiceGame.csproj|c:\\users\\fordp\\onedrive\\desktop\\repos\\simpledicegame\\simpledicegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69542900-379D-465E-A8CA-0391C28C2BDB}|SimpleDiceGame\\SimpleDiceGame.csproj|solutionrelative:simpledicegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fordp\\OneDrive\\Desktop\\repos\\SimpleDiceGame\\SimpleDiceGame\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleDiceGame\\Program.cs",
+              "ToolTip": "C:\\Users\\fordp\\OneDrive\\Desktop\\repos\\SimpleDiceGame\\SimpleDiceGame\\Program.cs",
+              "RelativeToolTip": "SimpleDiceGame\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:02:50.853Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
