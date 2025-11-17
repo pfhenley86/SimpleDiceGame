@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\fordp\\OneDrive\\Desktop\\repos\\SimpleDiceGame\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{69542900-379D-465E-A8CA-0391C28C2BDB}|SimpleDiceGame\\SimpleDiceGame.csproj|c:\\users\\fordp\\onedrive\\desktop\\repos\\simpledicegame\\simpledicegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{69542900-379D-465E-A8CA-0391C28C2BDB}|SimpleDiceGame\\SimpleDiceGame.csproj|solutionrelative:simpledicegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A3EE303F-3C63-43A3-857C-21D29C997E10}|SimpleDiceGame\\SimpleDiceGame.csproj|c:\\users\\fordp\\onedrive\\desktop\\repos\\simpledicegame\\simpledicegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3EE303F-3C63-43A3-857C-21D29C997E10}|SimpleDiceGame\\SimpleDiceGame.csproj|solutionrelative:simpledicegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,9 +28,9 @@
               "RelativeDocumentMoniker": "SimpleDiceGame\\Program.cs",
               "ToolTip": "C:\\Users\\fordp\\OneDrive\\Desktop\\repos\\SimpleDiceGame\\SimpleDiceGame\\Program.cs",
               "RelativeToolTip": "SimpleDiceGame\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T16:02:50.853Z",
+              "WhenOpened": "2025-11-17T16:18:17.443Z",
               "EditorCaption": ""
             }
           ]

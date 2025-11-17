@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleDiceGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6ead59f4beb6dd1a7daffaf4fa714d74d5081778")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleDiceGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleDiceGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
